@@ -1,0 +1,53 @@
+import { User } from '../store/auth-store';
+
+export const mockUsers: Record<string, User & { password: string }> = {
+  'admin@school.com': {
+    id: '1',
+    name: 'John Anderson',
+    email: 'admin@school.com',
+    password: 'admin123',
+    role: 'super_admin',
+    phone: '+1 234 567 8900',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=John',
+  },
+  'teacher@school.com': {
+    id: '2',
+    name: 'Sarah Williams',
+    email: 'teacher@school.com',
+    password: 'teacher123',
+    role: 'teacher',
+    phone: '+1 234 567 8901',
+    employeeId: 'EMP-0012',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah',
+  },
+  'student@school.com': {
+    id: '3',
+    name: 'Michael Brown',
+    email: 'student@school.com',
+    password: 'student123',
+    role: 'student',
+    phone: '+1 234 567 8902',
+    rollNumber: 'STU-2024-001',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Michael',
+  },
+  'accountant@school.com': {
+    id: '4',
+    name: 'Emily Davis',
+    email: 'accountant@school.com',
+    password: 'accountant123',
+    role: 'accountant',
+    phone: '+1 234 567 8903',
+    employeeId: 'EMP-0034',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Emily',
+  },
+  'librarian@school.com': {
+    id: '5',
+    name: 'James Wilson',
+    email: 'librarian@school.com',
+    password: 'librarian123',
+    role: 'librarian',
+    phone: '+1 234 567 8904',
+    employeeId: 'EMP-0056',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=James',
+  },
+};
